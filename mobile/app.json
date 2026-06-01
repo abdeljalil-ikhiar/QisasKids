@@ -1,0 +1,30 @@
+{
+  "expo": {
+    "name": "Qisas Kids",
+    "slug": "qisas-kids",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "icon": "./src/assets/images/avatar-companions.png",
+    "splash": {
+      "image": "./src/assets/images/night-home.jpg",
+      "resizeMode": "cover",
+      "backgroundColor": "#1E2A4A"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "app.qisaskids.mobile"
+    },
+    "android": {
+      "package": "app.qisaskids.mobile",
+      "adaptiveIcon": {
+        "foregroundImage": "./src/assets/images/avatar-companions.png",
+        "backgroundColor": "#F5EDE0"
+      }
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
